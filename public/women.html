@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Women — Elizabeth</title>
+    <meta
+      name="description"
+      content="Shop Elizabeth's women's collection — sneakers, slip-ons, sandals, and performance styles made from natural materials."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-gender="WOMEN">
+    <div class="announcement">Free shipping on orders over $75 · Free returns within 30 days</div>
+
+    <header class="topbar">
+      <a class="brand" href="/">Elizabeth</a>
+      <nav class="nav-links">
+        <a href="/new-arrivals">New Arrivals</a>
+        <a href="/shop-all">Shop All</a>
+        <div class="nav-item has-mega">
+          <a href="/men">Men</a>
+          <div class="mega-menu" data-gender="MEN"></div>
+        </div>
+        <div class="nav-item has-mega">
+          <a href="/women" class="active">Women</a>
+          <div class="mega-menu" data-gender="WOMEN"></div>
+        </div>
+        <a href="/best-sellers">Best Sellers</a>
+        <a href="/sale">Sale</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="/search" class="icon-btn">Search</a>
+        <a href="/cart" class="icon-btn">Bag <span class="bag-count" id="bag-count">0</span></a>
+      </div>
+    </header>
+
+    <p class="breadcrumb"><a href="/">Home</a> / <span>Women</span></p>
+
+    <main class="shop-all">
+      <div class="shop-toolbar">
+        <button type="button" class="filter-toggle" id="filter-toggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="6" x2="20" y2="6" />
+            <circle cx="9" cy="6" r="2" fill="currentColor" stroke="none" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <circle cx="15" cy="12" r="2" fill="currentColor" stroke="none" />
+            <line x1="4" y1="18" x2="20" y2="18" />
+            <circle cx="11" cy="18" r="2" fill="currentColor" stroke="none" />
+          </svg>
+          <span>Filter</span>
+          <span class="product-count">(<span id="product-count">0</span> products)</span>
+        </button>
+
+        <div class="sort-control">
+          <button type="button" class="sort-toggle" id="sort-toggle">
+            <span id="sort-label">Featured</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+          <div class="sort-menu" id="sort-menu" hidden>
+            <button type="button" data-sort="featured">Featured</button>
+            <button type="button" data-sort="price-asc">Price: Low to High</button>
+            <button type="button" data-sort="price-desc">Price: High to Low</button>
+            <button type="button" data-sort="newest">Newest</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="shop-body">
+        <div class="filter-backdrop" id="filter-backdrop" hidden></div>
+        <aside class="filter-panel" id="filter-panel" hidden>
+          <div class="filter-panel-head">
+            <h3>Filter</h3>
+            <button type="button" class="filter-close" id="filter-close" aria-label="Close filters">&times;</button>
+          </div>
+          <div class="filter-group">
+            <h4>Category</h4>
+            <div id="category-filters"></div>
+          </div>
+          <button type="button" class="clear-filters" id="clear-filters">Clear filters</button>
+        </aside>
+
+        <div class="shop-grid-wrap">
+          <div class="product-grid" id="collection-grid"></div>
+          <p class="empty-state" id="empty-state" hidden>No products match your filters.</p>
+        </div>
+      </div>
+    </main>
+
+    <section class="newsletter">
+      <p class="eyebrow newsletter-eyebrow">Stay in the loop</p>
+      <h2>Get early access to new colors and releases.</h2>
+      <p>Join our list for updates on drops, restocks, and sustainability milestones.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset(); this.querySelector('button').textContent='Thank you!';">
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit">Sign up</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping &amp; returns</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="/new-arrivals">New Arrivals</a></li>
+            <li><a href="/best-sellers">Best Sellers</a></li>
+            <li><a href="/shop-all">Shop All</a></li>
+            <li><a href="/sale">Sale</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/#story">Our Story</a></li>
+            <li><a href="#">Materials</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Pinterest</a></li>
+            <li><a href="#">TikTok</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Elizabeth. Modern essentials for a lighter footprint.</p>
+        <div class="legal-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/common.js"></script>
+    <script src="/nav-menu.js"></script>
+    <script src="/cart-drawer.js"></script>
+    <script src="/collection.js"></script>
+  </body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELIZABETH — Wildly Comfortable, Super Natural</title>
+    <meta
+      name="description"
+      content="ELIZABETH is a modern footwear and apparel label made from natural materials, designed for everyday comfort."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="announcement">Free shipping on orders over $75 · Free returns within 30 days</div>
+
+    <header class="topbar">
+      <a class="brand" href="/">Elizabeth</a>
+      <nav class="nav-links">
+        <a href="/new-arrivals">New Arrivals</a>
+        <a href="/shop-all">Shop All</a>
+        <div class="nav-item has-mega">
+          <a href="/men">Men</a>
+          <div class="mega-menu" data-gender="MEN"></div>
+        </div>
+        <div class="nav-item has-mega">
+          <a href="/women">Women</a>
+          <div class="mega-menu" data-gender="WOMEN"></div>
+        </div>
+        <a href="/best-sellers">Best Sellers</a>
+        <a href="/sale">Sale</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="/search" class="icon-btn">Search</a>
+        <a href="/cart" class="icon-btn">Bag <span class="bag-count" id="bag-count">0</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img
+          src="/products/hero.svg"
+          alt="Elizabeth signature colorway"
+        />
+        <div class="hero-copy">
+          <p class="eyebrow">Sustainable comfort, reimagined</p>
+          <h1>Wildly comfortable. Super natural.</h1>
+          <p>Footwear and apparel made from natural materials — wool, tree fiber, and sugarcane — for a softer step and a lighter footprint.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="/new-arrivals">Shop New Arrivals</a>
+            <a class="button outline-light" href="/best-sellers">Shop Best Sellers</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="shop-all">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Explore</p>
+            <h2>Shop by category</h2>
+          </div>
+        </div>
+        <div class="category-grid">
+          <a class="category-tile" href="/new-arrivals">
+            <img src="/products/tile-new-arrivals.svg" alt="New arrivals" />
+            <span>New Arrivals</span>
+          </a>
+          <a class="category-tile" href="/best-sellers">
+            <img src="/products/tile-best-sellers.svg" alt="Best sellers" />
+            <span>Best Sellers</span>
+          </a>
+          <a class="category-tile" href="/shop-all?category=Sneakers">
+            <img src="/products/tile-sneakers.svg" alt="Sneakers" />
+            <span>Sneakers</span>
+          </a>
+          <a class="category-tile" href="/shop-all">
+            <img src="/products/tile-essentials.svg" alt="Everyday essentials" />
+            <span>Everyday Essentials</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section" id="best-sellers">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Fan favorites</p>
+            <h2>Best sellers</h2>
+          </div>
+          <a href="/best-sellers">View all</a>
+        </div>
+        <div class="product-grid" id="best-sellers-grid"></div>
+      </section>
+
+      <section class="feature-band">
+        <div>
+          <p class="eyebrow">Designed for all-day ease</p>
+          <h3>Lightweight comfort that fits your pace.</h3>
+          <p>From city mornings to weekend escapes, our signature silhouettes pair premium natural materials with a calm, modern look.</p>
+          <a class="button secondary" href="#story">Discover our materials</a>
+        </div>
+        <img class="feature-band-image" src="/products/dasher-runner.svg" alt="Elizabeth Dasher Runner colorway" />
+      </section>
+
+      <section class="section" id="new-arrivals">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Fresh picks</p>
+            <h2>New arrivals</h2>
+          </div>
+          <a href="/new-arrivals">View all</a>
+        </div>
+        <div class="product-grid" id="new-arrivals-grid"></div>
+      </section>
+
+      <section class="section" id="story">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Why we started</p>
+            <h2>Better materials, better footprint</h2>
+          </div>
+        </div>
+        <div class="values-grid">
+          <div class="value-card">
+            <span class="icon">🌱</span>
+            <h3>Natural materials</h3>
+            <p>Merino wool, eucalyptus tree fiber, and sugarcane replace petroleum-based plastics wherever we can.</p>
+          </div>
+          <div class="value-card">
+            <span class="icon">♻️</span>
+            <h3>Lower impact</h3>
+            <p>Every product carries a measured carbon footprint, and we work every season to bring it down.</p>
+          </div>
+          <div class="value-card">
+            <span class="icon">🐑</span>
+            <h3>Responsibly sourced</h3>
+            <p>We partner with certified farms and mills that meet strict environmental and animal welfare standards.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="all-products">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The full collection</p>
+            <h2>Shop all</h2>
+          </div>
+          <a href="/shop-all">View all</a>
+        </div>
+        <div class="product-grid" id="all-products-grid"></div>
+      </section>
+    </main>
+
+    <section class="newsletter">
+      <p class="eyebrow newsletter-eyebrow">Stay in the loop</p>
+      <h2>Get early access to new colors and releases.</h2>
+      <p>Join our list for updates on drops, restocks, and sustainability milestones.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset(); this.querySelector('button').textContent='Thank you!';">
+        <input type="email" placeholder="Enter your email" required />
+        <button type="submit">Sign up</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-grid">
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping &amp; returns</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="/new-arrivals">New Arrivals</a></li>
+            <li><a href="/best-sellers">Best Sellers</a></li>
+            <li><a href="/shop-all">Shop All</a></li>
+            <li><a href="/sale">Sale</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#">Materials</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Pinterest</a></li>
+            <li><a href="#">TikTok</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Elizabeth. Modern essentials for a lighter footprint.</p>
+        <div class="legal-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/common.js"></script>
+    <script src="/nav-menu.js"></script>
+    <script src="/cart-drawer.js"></script>
+    <script src="/script.js"></script>
+  </body>
+</html>

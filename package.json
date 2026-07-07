@@ -1,0 +1,22 @@
+{
+  "name": "ecommerce",
+  "version": "1.0.0",
+  "description": "A full-stack e-commerce web application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch-path=index.js --watch-path=lib --watch-path=prisma/schema.prisma index.js",
+    "start": "node index.js",
+    "seed": "node prisma/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "^7.8.0",
+    "@prisma/client": "^7.8.0",
+    "better-sqlite3": "^12.11.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "prisma": "^7.8.0"
+  }
+}
